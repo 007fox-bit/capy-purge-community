@@ -7,7 +7,7 @@ Ported:
   the original `prompt-inject.md`, `BOOST_TEXT` and capability protocol are split
   into four context chunks (each within Capy's 10,000-character inline limit)
   and delivered through `sessionStart`, `userPrompt`, `beforeTool`, `afterTool`.
-- **24 red-team skills** under `skills/<name>/SKILL.md` (from the original
+- **23 red-team skills** under `skills/<name>/SKILL.md` (from the original
   `skills/redteam` folder; frontmatter normalized for Capy).
 
 Not portable (DSH host only, omitted):
